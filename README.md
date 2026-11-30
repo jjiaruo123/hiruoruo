@@ -1,6 +1,8 @@
 # hiruoruo
 
-Beginner documentation for **Canva**, an online graphic design platform. This repository holds the project proposal, the document plan, and the planned guides that help new users start from a template, personalize a design, and export or share the finished piece.
+Beginner documentation for **Canva**, an online graphic design platform. This repository holds the project proposal, the document plan, and the guides that help new users start from a template, personalize a design, and export or share the finished piece.
+
+**Start here:** [Quick Start — Sign In to Canva and Start a Design from a Template](quick-start.md). This guide covers the first core task end to end, from account requirements to a result check.
 
 ---
 
@@ -48,10 +50,9 @@ Beginners often face a blank canvas and do not know where to begin, and they ass
 ```
 hiruoruo/
 ├── README.md                          # Project proposal, reader, tasks, plan, and tool choice (this file)
+├── quick-start.md                     # Complete guide for Task 1: sign in and start a design from a template
 ├── docs/
-│   ├── quickstart.md                  # One-page quick start: sign in, pick a template, finish a first design
 │   ├── how-to/
-│   │   ├── start-a-design-from-template.md       # Task 1
 │   │   ├── edit-text-and-elements.md              # Task 2
 │   │   └── download-and-share-your-design.md       # Task 3
 │   ├── reference.md                   # Glossary of terms and key interface elements
@@ -64,8 +65,7 @@ hiruoruo/
 
 | Document | Type | Reader goal | Status |
 | --- | --- | --- | --- |
-| `docs/quickstart.md` | Quick start | Finish a first design from a template in under ten minutes. | Planned |
-| `docs/how-to/start-a-design-from-template.md` | How-to guide | Complete Task 1: sign in and start a design from a template. | Planned |
+| `quick-start.md` | Quick start | Complete Task 1: sign in and open a template in the editor, with a result check. | Written |
 | `docs/how-to/edit-text-and-elements.md` | How-to guide | Complete Task 2: edit text, images, and elements. | Planned |
 | `docs/how-to/download-and-share-your-design.md` | How-to guide | Complete Task 3: download or share the finished design. | Planned |
 | `docs/reference.md` | Reference | Look up terms such as template, canvas, element, text box, and share link. | Planned |
@@ -73,8 +73,8 @@ hiruoruo/
 
 ### 2.3 Writing Order
 
-1. Write the three how-to guides first, because they map directly to the core tasks.
-2. Add the quick start as a condensed version of the first two tasks.
+1. Write the quick start for Task 1 first, because signing in and opening a template is every reader's entry point. (Done: see [quick-start.md](quick-start.md).)
+2. Write the how-to guides for Tasks 2 and 3 next, following the same style rules.
 3. Complete the reference glossary and troubleshooting guide after the how-to guides are stable.
 
 ---
@@ -88,3 +88,7 @@ I write the documentation in Markdown and store it in this GitHub repository. Ma
 ## 4. Practice Materials
 
 The earlier GitHub tutorial, which explains how to create a private repository with a README, is kept under `practice/` so that it stays separate from the new project documentation. See [`practice/github-repository-guide.md`](practice/github-repository-guide.md).
+
+---
+
+Reference: Canva Help Center, [Create designs using templates](https://www.canva.com/help/create-designs-using-templates/). I put the account requirements before the steps in my [quick-start guide](quick-start.md), and I kept the exact button name "Customize this template" so readers can match the real interface.
