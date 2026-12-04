@@ -4,6 +4,8 @@ Beginner documentation for **Canva**, an online graphic design platform. This re
 
 **Start here:** [Quick Start — Sign In to Canva and Start a Design from a Template](quick-start.md). This guide covers the first core task end to end, from account requirements to a result check.
 
+XXXXXX
+
 ---
 
 ## 1. Project Proposal
