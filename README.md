@@ -4,6 +4,8 @@ Beginner documentation for **Canva**, an online graphic design platform. This re
 
 **Start here:** [Quick Start — Sign In to Canva and Start a Design from a Template](quick-start.md). This guide covers the first core task end to end, from account requirements to a result check.
 
+**Then continue:** [User Guide — Edit Your Design, Then Download or Share It](user-guide.md). This guide covers the two follow-up tasks with annotated screenshots from [`assets/`](assets/).
+
 ---
 
 ## 1. Project Proposal
@@ -51,10 +53,13 @@ Beginners often face a blank canvas and do not know where to begin, and they ass
 hiruoruo/
 ├── README.md                          # Project proposal, reader, tasks, plan, and tool choice (this file)
 ├── quick-start.md                     # Complete guide for Task 1: sign in and start a design from a template
+├── user-guide.md                      # Complete guides for Tasks 2 and 3: edit the design, then download or share it
+├── assets/                            # Screenshots used in user-guide.md
+│   ├── edit-text-toolbar.png          # Text box selected, text options bar visible
+│   ├── elements-panel.png             # Elements panel with keyword search results
+│   ├── share-menu-download.png        # Share panel with the Download option highlighted
+│   └── download-file-type.png         # File type dropdown: PNG, JPG, PDF, and more
 ├── docs/
-│   ├── how-to/
-│   │   ├── edit-text-and-elements.md              # Task 2
-│   │   └── download-and-share-your-design.md       # Task 3
 │   ├── reference.md                   # Glossary of terms and key interface elements
 │   └── troubleshooting.md             # Common problems and fixes
 └── practice/
@@ -66,16 +71,15 @@ hiruoruo/
 | Document | Type | Reader goal | Status |
 | --- | --- | --- | --- |
 | `quick-start.md` | Quick start | Complete Task 1: sign in and open a template in the editor, with a result check. | Written |
-| `docs/how-to/edit-text-and-elements.md` | How-to guide | Complete Task 2: edit text, images, and elements. | Planned |
-| `docs/how-to/download-and-share-your-design.md` | How-to guide | Complete Task 3: download or share the finished design. | Planned |
+| `user-guide.md` | User guide | Complete Tasks 2 and 3: edit text and elements, then download or share the design. | Written |
 | `docs/reference.md` | Reference | Look up terms such as template, canvas, element, text box, and share link. | Planned |
 | `docs/troubleshooting.md` | Troubleshooting | Fix common issues: template will not open, missing element, paid item, font display. | Planned |
 
 ### 2.3 Writing Order
 
 1. Write the quick start for Task 1 first, because signing in and opening a template is every reader's entry point. (Done: see [quick-start.md](quick-start.md).)
-2. Write the how-to guides for Tasks 2 and 3 next, following the same style rules.
-3. Complete the reference glossary and troubleshooting guide after the how-to guides are stable.
+2. Write the user guide for Tasks 2 and 3 next, following the same style rules and adding screenshots. (Done: see [user-guide.md](user-guide.md).)
+3. Complete the reference glossary and troubleshooting guide after the two guides are stable.
 
 ---
 

@@ -37,7 +37,7 @@ You have finished the task when:
 
 ## Next Step
 
-Continue with [Edit Text and Elements](docs/how-to/edit-text-and-elements.md) to replace the placeholder text and images with your own content.
+Continue with the [User Guide](user-guide.md) to replace the placeholder text and images with your own content, then download or share the finished design.
 
 ---
 
