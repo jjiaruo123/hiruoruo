@@ -5,6 +5,7 @@ Beginner documentation for **Canva**, an online graphic design platform. This re
 **Start here:** [Quick Start — Sign In to Canva and Start a Design from a Template](quick-start.md). This guide covers the first core task end to end, from account requirements to a result check.
 
 **Then continue:** [User Guide — Edit Your Design, Then Download or Share It](user-guide.md). This guide covers the two follow-up tasks with annotated screenshots from [`assets/`](assets/).
+**Have a question?** [FAQ — 3 verified answers about accounts, file types, and share links](faq.md).
 
 ---
 
