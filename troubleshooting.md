@@ -1,6 +1,6 @@
 # Troubleshooting
 
-> **Status:** Planned. This page will be expanded after the how-to guides are stable.
+Fixes for common problems in the tasks covered by the [Quick Start](../quick-start.md) and the [User Guide](../user-guide.md).
 
 ## Common Problems and Fixes
 
@@ -18,9 +18,9 @@
 
 ### The download shows a watermark or a Pro warning
 
-- Look through the design for any element marked with a Pro badge.
+- Look through the design for any element marked with a crown icon.
 - Replace that element with a free template, photo, or shape.
-- Export the design again after the Pro element is removed.
+- Export the design again after the Pro element is removed. See [FAQ question 2](../faq.md) for why the watermark appears.
 
 ### A font looks different after downloading
 
