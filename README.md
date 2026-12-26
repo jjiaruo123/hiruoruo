@@ -6,6 +6,8 @@ Beginner documentation for **Canva**, an online graphic design platform. This re
 
 **Then continue:** [User Guide — Edit Your Design, Then Download or Share It](user-guide.md). This guide covers the two follow-up tasks with annotated screenshots from [`assets/`](assets/).
 
+**Questions:** [FAQ](faq.md) — short, verified answers about free-account limits, watermarks, and where downloads are saved.
+
 ---
 
 ## 1. Project Proposal
@@ -54,6 +56,9 @@ hiruoruo/
 ├── README.md                          # Project proposal, reader, tasks, plan, and tool choice (this file)
 ├── quick-start.md                     # Complete guide for Task 1: sign in and start a design from a template
 ├── user-guide.md                      # Complete guides for Tasks 2 and 3: edit the design, then download or share it
+├── faq.md                             # 2–3 verified answers to common reader questions
+├── AGENTS.md                          # Short instructions for constrained AI editing
+├── review-report.md                   # AI review decisions, evidence, checks, and limits
 ├── assets/                            # Screenshots used in user-guide.md
 │   ├── edit-text-toolbar.png          # Text box selected, text options bar visible
 │   ├── elements-panel.png             # Elements panel with keyword search results
@@ -72,14 +77,17 @@ hiruoruo/
 | --- | --- | --- | --- |
 | `quick-start.md` | Quick start | Complete Task 1: sign in and open a template in the editor, with a result check. | Written |
 | `user-guide.md` | User guide | Complete Tasks 2 and 3: edit text and elements, then download or share the design. | Written |
-| `docs/reference.md` | Reference | Look up terms such as template, canvas, element, text box, and share link. | Planned |
-| `docs/troubleshooting.md` | Troubleshooting | Fix common issues: template will not open, missing element, paid item, font display. | Planned |
+| `faq.md` | FAQ | Get verified answers about free-account limits, watermarks, and download location. | Written |
+| `AGENTS.md` | AI editing instructions | Constrain any AI-assisted edit to the named passage, with facts and UI labels preserved. | Written |
+| `review-report.md` | Review report | Follow the evidence behind one AI review, the checks run, and the limits that remain. | Written |
+| `docs/reference.md` | Reference | Look up terms such as template, canvas, element, text box, and share link. | Written |
+| `docs/troubleshooting.md` | Troubleshooting | Fix common issues: template will not open, missing element, paid item, font display. | Written |
 
 ### 2.3 Writing Order
 
 1. Write the quick start for Task 1 first, because signing in and opening a template is every reader's entry point. (Done: see [quick-start.md](quick-start.md).)
 2. Write the user guide for Tasks 2 and 3 next, following the same style rules and adding screenshots. (Done: see [user-guide.md](user-guide.md).)
-3. Complete the reference glossary and troubleshooting guide after the two guides are stable.
+3. Add the FAQ, complete the reference glossary and troubleshooting guide, and record the AI review. (Done: see [faq.md](faq.md), [docs/reference.md](docs/reference.md), [docs/troubleshooting.md](docs/troubleshooting.md), and [review-report.md](review-report.md).)
 
 ---
 
