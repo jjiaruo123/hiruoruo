@@ -8,6 +8,8 @@ Beginner documentation for **Canva**, an online graphic design platform. This re
 
 **Questions:** [FAQ](faq.md) — short, verified answers about free-account limits, watermarks, and where downloads are saved.
 
+XXXXXX
+
 ---
 
 ## 1. Project Proposal
